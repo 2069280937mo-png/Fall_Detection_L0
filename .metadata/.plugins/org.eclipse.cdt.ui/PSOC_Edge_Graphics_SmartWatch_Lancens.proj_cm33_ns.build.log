@@ -1,0 +1,441 @@
+17:50:56 **** Build of configuration Debug for project PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_ns ****
+"C:\\Users\\hp\\ModusToolbox\\tools_3.7\\modus-shell\\bin\\make" CY_MAKE_IDE=eclipse CY_IDE_TOOLS_DIR=C:/Users/hp/ModusToolbox/tools_3.7 CY_IDE_BT_TOOLS_DIR= -j16 build_proj 
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Users/hp/AppData/Local/Programs/Python/Python39/python
+Searching installed tools in progress...
+Searching installed tools complete
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_cm33_ns Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+[1/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/i2c_finder_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/i2c_finder_app_cm33ns.c:28:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[2/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/motor_vibrator_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/motor_vibrator_app_cm33ns.c:25:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+In file included from include/motor_vibrator_app_cm33ns.h:25,
+                 from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/motor_vibrator_app_cm33ns.c:26:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[3/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/lsm6ds3tr_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/lsm6ds3tr_app_cm33ns.c:34:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/lsm6ds3tr_app_cm33ns.c: In function 'lsm6ds3tr_task':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/lsm6ds3tr_app_cm33ns.c:231:14: warning: unused variable 'debug_print_counter' [-Wunused-variable]
+  231 |     uint32_t debug_print_counter = 0;
+      |              ^~~~~~~~~~~~~~~~~~~
+[4/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/heap_usage_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/heap_usage_cm33ns.c:19:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[5/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/fall_algorithm_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/fall_algorithm_app_cm33ns.c:40:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[6/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/main.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/main.c:51:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/main.c:91:
+../modules/watchdog/ipc_watchdog.h:129:17: warning: "/*" within comment [-Wcomment]
+  129 |  *              /* 在 main 或 ipc 初始化中 *\
+../modules/watchdog/ipc_watchdog.h:168:17: warning: "/*" within comment [-Wcomment]
+  168 |  *              /* 在 core_data_exchange_cm33ns.c 中 *\
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/main.c:303:13: warning: 'mem_monitor_task' defined but not used [-Wunused-function]
+  303 | static void mem_monitor_task(void *pvParameters)
+      |             ^~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/main.c:192:22: warning: 'rtc_obj' defined but not used [-Wunused-variable]
+  192 | static mtb_hal_rtc_t rtc_obj;
+      |                      ^~~~~~~
+[7/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/watchdog_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/watchdog_app_cm33ns.c:29:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[8/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/ppg_app_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/ppg_app_cm33ns.c:31:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[9/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/external/C/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/ipc_watchdog_pipe_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/ipc_watchdog_pipe_cm33ns.c:17:
+../modules/watchdog/ipc_watchdog.h:129:17: warning: "/*" within comment [-Wcomment]
+  129 |  *              /* 在 main 或 ipc 初始化中 *\
+../modules/watchdog/ipc_watchdog.h:168:17: warning: "/*" within comment [-Wcomment]
+  168 |  *              /* 在 core_data_exchange_cm33ns.c 中 *\
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/ipc_watchdog_pipe_cm33ns.c:19:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[10/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/external/C/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.c:27:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.h:129:17: warning: "/*" within comment [-Wcomment]
+  129 |  *              /* 在 main 或 ipc 初始化中 *\
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.h:168:17: warning: "/*" within comment [-Wcomment]
+  168 |  *              /* 在 core_data_exchange_cm33ns.c 中 *\
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.c:30:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.c:103:20: warning: 'get_state_string' defined but not used [-Wunused-function]
+  103 | static const char* get_state_string(ipc_wdog_state_t state)
+      |                    ^~~~~~~~~~~~~~~~
+[11/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/i2c_controller_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/i2c_controller_cm33ns.c:26:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[12/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/hibernate_shutdown_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/hibernate_shutdown_cm33ns.c:13:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[13/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/local/source/uart_clock_sync_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/source/uart_clock_sync_cm33ns.c:12:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+[14/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/external/C/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/watchdog_control_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/watchdog_control_cm33ns.c:10:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/watchdog_control_cm33ns.c:12:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.h:129:17: warning: "/*" within comment [-Wcomment]
+  129 |  *              /* 在 main 或 ipc 初始化中 *\
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/watchdog/ipc_watchdog.h:168:17: warning: "/*" within comment [-Wcomment]
+  168 |  *              /* 在 core_data_exchange_cm33ns.c 中 *\
+[15/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/external/C/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:18:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+include/main.h:161:9: warning: "AUTO_SPO2_INTERVAL_S" redefined
+  161 | #define AUTO_SPO2_INTERVAL_S            1800    /* 30分钟 */
+      |         ^~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:12:
+../modules/PAH8316LS-IN/pah831x_drv.h:280:9: note: this is the location of the previous definition
+  280 | #define AUTO_SPO2_INTERVAL_S     (1800)  /* 血氧自动测量间隔：30分钟 */
+      |         ^~~~~~~~~~~~~~~~~~~~
+include/main.h:184:9: warning: "AUTO_HR_INTERVAL_S" redefined
+  184 | #define AUTO_HR_INTERVAL_S              120     /* 2分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+../modules/PAH8316LS-IN/pah831x_drv.h:274:9: note: this is the location of the previous definition
+  274 | #define AUTO_HR_INTERVAL_S       (120)   /* 心率自动测量间隔：2分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+include/main.h:187:9: warning: "AUTO_HR_DURATION_S" redefined
+  187 | #define AUTO_HR_DURATION_S              60      /* 1分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+../modules/PAH8316LS-IN/pah831x_drv.h:277:9: note: this is the location of the previous definition
+  277 | #define AUTO_HR_DURATION_S       (60)    /* 心率自动测量时长：1分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:41:
+../modules/watchdog/ipc_watchdog.h:129:17: warning: "/*" within comment [-Wcomment]
+  129 |  *              /* 在 main 或 ipc 初始化中 *\
+../modules/watchdog/ipc_watchdog.h:168:17: warning: "/*" within comment [-Wcomment]
+  168 |  *              /* 在 core_data_exchange_cm33ns.c 中 *\
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c: In function 'ipc_callback':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:383:14: warning: unused variable 'word0' [-Wunused-variable]
+  383 |     uint32_t word0 = msgData[0];
+      |              ^~~~~
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:8:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c: In function 'core_data_exchange_task':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.h:50:52: warning: format '%X' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   50 | #define CORE_DE_LOG_INFO(fmt, ...)          printf("[IPCE33] " fmt "\r\n", ##__VA_ARGS__)
+      |                                                    ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:587:25: note: in expansion of macro 'CORE_DE_LOG_INFO'
+  587 |                         CORE_DE_LOG_INFO("[PPG-DEBUG] RX value=0x%08X, unpacked ppg_cmd=%d", value, ppg_cmd);
+      |                         ^~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c: At top level:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/ipc_shared/core_data_exchange/core_data_exchange_cm33ns.c:72:17: warning: 'g_seq_num' defined but not used [-Wunused-variable]
+   72 | static uint16_t g_seq_num = 0;
+      |                 ^~~~~~~~~
+[16/17] Building object file C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/Debug/external/C/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.o
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:31:
+include/main.h:117:1: warning: "/*" within comment [-Wcomment]
+  117 | /* UART 时钟同步开关 - 解决 CM33 UART 乱码问题 */
+include/main.h:161:9: warning: "AUTO_SPO2_INTERVAL_S" redefined
+  161 | #define AUTO_SPO2_INTERVAL_S            1800    /* 30分钟 */
+      |         ^~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:21:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.h:280:9: note: this is the location of the previous definition
+  280 | #define AUTO_SPO2_INTERVAL_S     (1800)  /* 血氧自动测量间隔：30分钟 */
+      |         ^~~~~~~~~~~~~~~~~~~~
+include/main.h:184:9: warning: "AUTO_HR_INTERVAL_S" redefined
+  184 | #define AUTO_HR_INTERVAL_S              120     /* 2分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.h:274:9: note: this is the location of the previous definition
+  274 | #define AUTO_HR_INTERVAL_S       (120)   /* 心率自动测量间隔：2分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+include/main.h:187:9: warning: "AUTO_HR_DURATION_S" redefined
+  187 | #define AUTO_HR_DURATION_S              60      /* 1分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.h:277:9: note: this is the location of the previous definition
+  277 | #define AUTO_HR_DURATION_S       (60)    /* 心率自动测量时长：1分钟 */
+      |         ^~~~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:70:9: warning: "LOG_PRINT" redefined
+   70 | #define LOG_PRINT LOG_INFO_CM33NS
+      |         ^~~~~~~~~
+In file included from C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:48:
+../modules/PAH8316LS-IN/pah_sensor/pah831x_comm.h:58:9: note: this is the location of the previous definition
+   58 | #define LOG_PRINT(...) do {} while (0)
+      |         ^~~~~~~~~
+In file included from include/main.h:32:
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c: In function 'pah831x_task_loop':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:730:23: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+  730 |             LOG_PRINT("PAH831X_DRV: Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                            |
+      |                                                                            uint32_t {aka long unsigned int}
+../modules/log_control_cm33ns/log_control_cm33ns.h:174:16: note: in definition of macro 'LOG_INFO_CM33NS'
+  174 |         printf(__VA_ARGS__); \
+      |                ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:730:13: note: in expansion of macro 'LOG_PRINT'
+  730 |             LOG_PRINT("PAH831X_DRV: Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |             ^~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:730:52: note: format string is defined here
+  730 |             LOG_PRINT("PAH831X_DRV: Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |                                                   ~^
+      |                                                    |
+      |                                                    int
+      |                                                   %ld
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:680:20: warning: unused variable 'MAX_CONSECUTIVE_FAILURES' [-Wunused-variable]
+  680 |     const uint32_t MAX_CONSECUTIVE_FAILURES = 10;  // 最大连续失败次数
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:679:14: warning: unused variable 'consecutive_failures' [-Wunused-variable]
+  679 |     uint32_t consecutive_failures = 0;
+      |              ^~~~~~~~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:671:14: warning: unused variable 'i' [-Wunused-variable]
+  671 |     uint16_t i;
+      |              ^
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:670:24: warning: unused variable 'ppg_sample' [-Wunused-variable]
+  670 |     pah831x_ppg_sample ppg_sample;
+      |                        ^~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:669:30: warning: unused variable 'ecg_sample_num' [-Wunused-variable]
+  669 |     uint16_t ppg_sample_num, ecg_sample_num;
+      |                              ^~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:669:14: warning: unused variable 'ppg_sample_num' [-Wunused-variable]
+  669 |     uint16_t ppg_sample_num, ecg_sample_num;
+      |              ^~~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:668:14: warning: unused variable 'data_count' [-Wunused-variable]
+  668 |     uint16_t data_count;
+      |              ^~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:667:13: warning: unused variable 'fifo_buffer' [-Wunused-variable]
+  667 |     uint8_t fifo_buffer[256];
+      |             ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:666:24: warning: unused variable 'ppg_data' [-Wunused-variable]
+  666 |     pah831x_ppg_data_t ppg_data;
+      |                        ^~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c: In function 'demo_ppg_SHRD_dri_831x':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:1223:23: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+ 1223 |             LOG_PRINT("Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |                       ^~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                               |
+      |                                                               uint32_t {aka long unsigned int}
+../modules/log_control_cm33ns/log_control_cm33ns.h:174:16: note: in definition of macro 'LOG_INFO_CM33NS'
+  174 |         printf(__VA_ARGS__); \
+      |                ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:1223:13: note: in expansion of macro 'LOG_PRINT'
+ 1223 |             LOG_PRINT("Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |             ^~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:1223:39: note: format string is defined here
+ 1223 |             LOG_PRINT("Touch_value = %d \n", _ppg_data_out_alg.touch_value);
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c: In function 'hr_task_process_once':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2186:23: warning: format '%d' expects argument of type 'int', but argument 4 has type 'cy_rslt_t' {aka 'long unsigned int'} [-Wformat=]
+ 2186 |             LOG_PRINT("PAH831X_HR_TASK: Added HR=%d mode=%s result=%d\r\n",
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2187 |                      *hr_out, save_history ? "manual" : "auto", flash_result);
+      |                                                                 ~~~~~~~~~~~~
+      |                                                                 |
+      |                                                                 cy_rslt_t {aka long unsigned int}
+../modules/log_control_cm33ns/log_control_cm33ns.h:174:16: note: in definition of macro 'LOG_INFO_CM33NS'
+  174 |         printf(__VA_ARGS__); \
+      |                ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2186:13: note: in expansion of macro 'LOG_PRINT'
+ 2186 |             LOG_PRINT("PAH831X_HR_TASK: Added HR=%d mode=%s result=%d\r\n",
+      |             ^~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2186:69: note: format string is defined here
+ 2186 |             LOG_PRINT("PAH831X_HR_TASK: Added HR=%d mode=%s result=%d\r\n",
+      |                                                                    ~^
+      |                                                                     |
+      |                                                                     int
+      |                                                                    %ld
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c: In function 'spo2_task_process_once':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2432:23: warning: format '%d' expects argument of type 'int', but argument 4 has type 'cy_rslt_t' {aka 'long unsigned int'} [-Wformat=]
+ 2432 |             LOG_PRINT("PAH831X_SPO2_TASK: Added SpO2=%d mode=%s result=%d\r\n",
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2433 |                      valid_spo2, save_history ? "manual" : "auto", spo2_flash_result);
+      |                                                                    ~~~~~~~~~~~~~~~~~
+      |                                                                    |
+      |                                                                    cy_rslt_t {aka long unsigned int}
+../modules/log_control_cm33ns/log_control_cm33ns.h:174:16: note: in definition of macro 'LOG_INFO_CM33NS'
+  174 |         printf(__VA_ARGS__); \
+      |                ^~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2432:13: note: in expansion of macro 'LOG_PRINT'
+ 2432 |             LOG_PRINT("PAH831X_SPO2_TASK: Added SpO2=%d mode=%s result=%d\r\n",
+      |             ^~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2432:73: note: format string is defined here
+ 2432 |             LOG_PRINT("PAH831X_SPO2_TASK: Added SpO2=%d mode=%s result=%d\r\n",
+      |                                                                        ~^
+      |                                                                         |
+      |                                                                         int
+      |                                                                        %ld
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c: In function 'pah831x_auto_health_task_loop':
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2918:11: warning: unused variable 'hr_grader_out' [-Wunused-variable]
+ 2918 |     float hr_grader_out = 0;
+      |           ^~~~~~~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2917:11: warning: unused variable 'hr_out_f' [-Wunused-variable]
+ 2917 |     float hr_out_f = 0;
+      |           ^~~~~~~~
+C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/modules/PAH8316LS-IN/pah831x_drv.c:2916:13: warning: unused variable 'got_time_out' [-Wunused-variable]
+ 2916 |     uint8_t got_time_out = 0;
+      |             ^~~~~~~~~~~~
+[17/17] Linking, creating elf file build/APP_KIT_PSE84_EVAL_EPC2/Debug/proj_cm33_ns.elf
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(pxialg_r.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(pxialg.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(Hr_motion_function.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(hrv.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(fft.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(fun.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(high_pass_filter.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(RLS.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(band_pass_filter.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ../modules/PAH8316LS-IN/alg_lib/hrd/V307009_11/libpaw8001_ofn_v307009_11_m33_hard_gcc.a(Hr_motion.o) uses 2-byte wchar_t yet the output is to use 4-byte wchar_t; use of wchar_t values across objects may fail
+
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/arm-none-eabi-objcopy -O ihex C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/APP_KIT_PSE84_EVAL_EPC2/Debug/proj_cm33_ns.elf C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/APP_KIT_PSE84_EVAL_EPC2/Debug/proj_cm33_ns.hex
+C:/Users/hp/Infineon/Tools/mtb-gcc-arm-eabi/14.2.1/gcc/bin/arm-none-eabi-objcopy -O binary C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/APP_KIT_PSE84_EVAL_EPC2/Debug/proj_cm33_ns.elf C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/build/APP_KIT_PSE84_EVAL_EPC2/Debug/proj_cm33_ns.bin
+==============================================================================
+= Build complete =
+==============================================================================
+
+  -----------------------------------------------------------------------------------
+ | Memory/Region/Section         |     Offset |                 Used |     Available |
+  -----------------------------------------------------------------------------------
+ | CM55_DTCM_INTERNAL            |            |              197,632 |       262,144 |
+ |   m55_data                    | 0x00000000 | ( 75%)       197,632 |       262,144 |
+ |     .data                     | 0x00000000 |               14,820 |               |
+ |     .noinit                   | 0x000039e8 |                  152 |               |
+ |     .bss                      | 0x00003a80 |              182,660 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | CM55_ITCM_INTERNAL            |            |               69,720 |       262,144 |
+ |   m55_code                    | 0x00000000 | ( 27%)        69,720 |       262,144 |
+ |     .app_code_itcm            | 0x00000000 |               68,960 |               |
+ |     .ram_vectors              | 0x00011000 |                  760 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | RRAM                          |            |              221,592 |       524,288 |
+ |   extended_boot_reserved      | 0x00000000 | (100%)        69,632 |        69,632 |
+ |   bootloader_nvm              | 0x00011000 | ( 38%)        61,848 |       163,840 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |               59,760 |               |
+ |     .ARM.exidx                | 0x0000ed70 |                    8 |               |
+ |     .copy.table               | 0x0000ed78 |                   24 |               |
+ |     .zero.table               | 0x0000ed90 |                    8 |               |
+ |     .cy_signature             | 0x00013400 |                1,024 |               |
+ |   user_nvm                    | 0x0005b000 | (  0%)             0 |        32,768 |
+ |   reserved_region             | 0x00063000 | (100%)        90,112 |        90,112 |
+ |   RRAM_cm33_write             | 0x00079000 | (  0%)             0 |        12,288 |
+ |   RRAM_cm55_write             | 0x0007c000 | (  0%)             0 |        16,384 |
+ |   <unallocated>               |            |                      |       139,264 |
+  -----------------------------------------------------------------------------------
+ | SMIF0MEM1                     |            |            6,045,684 |    16,777,216 |
+ |   USER_DATA                   | 0x00000000 | (  0%)             0 |     1,048,576 |
+ |   m33s_nvm                    | 0x00100000 | (  5%)        27,068 |       524,288 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .vector_table             | 0x00000400 |                1,028 |               |
+ |     .gnu.sgstubs              | 0x00000820 |                   32 |               |
+ |     .app_code_main            | 0x00000c00 |               24,944 |               |
+ |     .ARM.exidx                | 0x00006d70 |                    8 |               |
+ |     .copy.table               | 0x00006d78 |                   24 |               |
+ |     .zero.table               | 0x00006d90 |                    8 |               |
+ |   m33s_trailer                | 0x00180000 | (  0%)             0 |       131,072 |
+ |   m33_nvm                     | 0x001a0000 | ( 74%)       385,640 |       524,288 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |              384,576 |               |
+ |     .ARM.exidx                | 0x0005e240 |                    8 |               |
+ |     .copy.table               | 0x0005e248 |                   24 |               |
+ |     .zero.table               | 0x0005e260 |                    8 |               |
+ |   m33_trailer                 | 0x00220000 | (  0%)             0 |       131,072 |
+ |   m55_nvm                     | 0x00240000 | ( 87%)     5,632,976 |     6,488,064 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |            5,631,888 |               |
+ |     .ARM.exidx                | 0x0055f390 |                    8 |               |
+ |     .copy.table               | 0x0055f398 |                   48 |               |
+ |     .zero.table               | 0x0055f3c8 |                    8 |               |
+ |   m55_trailer                 | 0x00870000 | (  0%)             0 |        65,536 |
+ |   m33s_upgrade_slot           | 0x00880000 | (  0%)             0 |       655,360 |
+ |   m33_upgrade_slot            | 0x00920000 | (  0%)             0 |       655,360 |
+ |   m55_upgrade_slot            | 0x009c0000 | (  0%)             0 |     6,553,600 |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | SOCMEM_RAM                    |            |            3,852,696 |     5,242,880 |
+ |   m55_code_secondary          | 0x00000000 | ( 78%)       204,800 |       262,144 |
+ |     .app_code_socmem          | 0x00000000 |              204,800 |               |
+ |   m55_data_secondary          | 0x00040000 | (100%)     1,835,008 |     1,835,008 |
+ |     .cy_socmem_data           | 0x00000000 |               49,984 |               |
+ |     .heap                     | 0x0000c340 |            1,785,024 |               |
+ |   m33_m55_shared              | 0x00200000 | (100%)       131,072 |       131,072 |
+ |     .reserved_socmem          | 0x00000000 |              131,072 |               |
+ |   sram_manager_shared         | 0x00220000 | (  0%)             0 |       131,072 |
+ |   gfx_mem                     | 0x00240000 | ( 58%)     1,681,816 |     2,883,584 |
+ |     .cy_gpu_buf               | 0x00000000 |            1,681,816 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | SRAM                          |            |              543,221 |     1,048,576 |
+ |   extended_boot_sram_reserved | 0x00000000 | (100%)         4,096 |         4,096 |
+ |   m33s_shared                 | 0x00001000 | (  0%)             0 |         4,096 |
+ |   m33s_code                   | 0x00002000 | (  1%)         1,504 |       217,088 |
+ |     .app_code_ram             | 0x00000000 |                1,504 |               |
+ |   m33s_data                   | 0x00037000 | ( 98%)       133,120 |       135,168 |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .data                     | 0x00000354 |                  228 |               |
+ |     .app_code_ram             | 0x00000354 |               16,276 |               |
+ |     .bss                      | 0x00000438 |                  120 |               |
+ |     .noinit                   | 0x000004b0 |                  149 |               |
+ |     .heap                     | 0x00000548 |              131,768 |               |
+ |     .data                     | 0x000042e8 |                1,540 |               |
+ |     .bss                      | 0x000048ec |               26,820 |               |
+ |     .noinit                   | 0x0000b1b0 |                  149 |               |
+ |     .heap                     | 0x0000b248 |               81,336 |               |
+ |   m33_code                    | 0x00058000 | (  4%)        11,896 |       282,624 |
+ |     .app_code_ram             | 0x00000000 |               11,896 |               |
+ |   m33_data                    | 0x0009d000 | ( 99%)       391,161 |       393,216 |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .data                     | 0x00000354 |                  504 |               |
+ |     .bss                      | 0x00000550 |               51,096 |               |
+ |     .noinit                   | 0x0000cce8 |                  149 |               |
+ |     .heap                     | 0x0000cd80 |              338,560 |               |
+ |   m33s_allocatable_shared     | 0x000fd000 | (  0%)            12 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                   12 |               |
+ |   m33_allocatable_shared      | 0x000fe000 | ( 20%)           804 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                  804 |               |
+ |   m55_allocatable_shared      | 0x000ff000 | ( 15%)           628 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                  628 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+mkdir -p ../build ../build/project_hex
+(cd ../bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/GeneratedSource && C:/Users/hp/Infineon/Tools/ModusToolbox-Edge-Protect-Security-Suite-1.6.1/tools/edgeprotecttools/bin/edgeprotecttools.exe run-config -i boot_with_bldr.json --symbol-search ../../../../proj_cm33_s/../bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2)
+: E : INFO  : sign_proj_bootloader: command "sign" validation succeeded
+: E : INFO  : Image saved to 'C:\Users\hp\Desktop\Backups\Hia\PSOC_Edge_Graphics_SmartWatch_Lancens\build\project_hex\proj_bootloader_signed.hex'
+: E : INFO  : sign_proj_bootloader: command "sign" succeeded
+: E : INFO  : Image 0: command "sign" validation succeeded
+: E : INFO  : Image saved to 'C:\Users\hp\Desktop\Backups\Hia\PSOC_Edge_Graphics_SmartWatch_Lancens\build\project_hex\proj_cm33_s_signed.hex'
+: E : INFO  : Image 0: command "sign" succeeded
+: E : INFO  : Image 1: command "sign" validation succeeded
+: E : INFO  : Image saved to 'C:\Users\hp\Desktop\Backups\Hia\PSOC_Edge_Graphics_SmartWatch_Lancens\build\project_hex\proj_cm33_ns_signed.hex'
+: E : INFO  : Image 1: command "sign" succeeded
+: E : INFO  : Image 2: command "sign" validation succeeded
+: E : INFO  : Image saved to 'C:\Users\hp\Desktop\Backups\Hia\PSOC_Edge_Graphics_SmartWatch_Lancens\build\project_hex\proj_cm55_signed.hex'
+: E : INFO  : Image 2: command "sign" succeeded
+: E : INFO  : merge: command "merge" validation succeeded
+: E : INFO  : merge: command "merge" succeeded
+
+17:51:27 Build Finished. 0 errors, 67 warnings. (took 31s.565ms)
+

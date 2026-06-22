@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<list key="findhistory">
+			<item value="__vFilter"/>
+			<item value="inline"/>
+			<item value="MODEL_HIA_dequeue"/>
+			<item value="MODEL_IMAI_init"/>
+			<item value="fy"/>
+			<item value="fx"/>
+			<item value="b_1_factors"/>
+			<item value="GetBlendVal"/>
+			<item value="rot_previous"/>
+			<item value="GetDimension"/>
+			<item value="LastAccelTime"/>
+			<item value="prev_force"/>
+			<item value="RawAcc"/>
+			<item value="force_feature"/>
+			<item value="buffer_pos"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="1106"/>
+		<item key="DIALOG_Y_ORIGIN" value="377"/>
+	</section>
+</section>

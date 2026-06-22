@@ -1,0 +1,131 @@
+17:55:27 **** Build of configuration Debug for project PSOC_Edge_Graphics_SmartWatch_Lancens.proj_bootloader ****
+"C:\\Users\\hp\\ModusToolbox\\tools_3.7\\modus-shell\\bin\\make" CY_MAKE_IDE=eclipse CY_IDE_TOOLS_DIR=C:/Users/hp/ModusToolbox/tools_3.7 CY_IDE_BT_TOOLS_DIR= -j16 build_proj 
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Users/hp/AppData/Local/Programs/Python/Python39/python
+Searching installed tools in progress...
+Searching installed tools complete
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_bootloader Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/Backups/Hia/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+ninja: no work to do.
+==============================================================================
+= Build complete =
+==============================================================================
+
+  -----------------------------------------------------------------------------------
+ | Memory/Region/Section         |     Offset |                 Used |     Available |
+  -----------------------------------------------------------------------------------
+ | CM55_DTCM_INTERNAL            |            |              197,632 |       262,144 |
+ |   m55_data                    | 0x00000000 | ( 75%)       197,632 |       262,144 |
+ |     .data                     | 0x00000000 |               14,820 |               |
+ |     .noinit                   | 0x000039e8 |                  152 |               |
+ |     .bss                      | 0x00003a80 |              182,660 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | CM55_ITCM_INTERNAL            |            |               69,720 |       262,144 |
+ |   m55_code                    | 0x00000000 | ( 27%)        69,720 |       262,144 |
+ |     .app_code_itcm            | 0x00000000 |               68,960 |               |
+ |     .ram_vectors              | 0x00011000 |                  760 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | RRAM                          |            |              221,592 |       524,288 |
+ |   extended_boot_reserved      | 0x00000000 | (100%)        69,632 |        69,632 |
+ |   bootloader_nvm              | 0x00011000 | ( 38%)        61,848 |       163,840 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |               59,760 |               |
+ |     .ARM.exidx                | 0x0000ed70 |                    8 |               |
+ |     .copy.table               | 0x0000ed78 |                   24 |               |
+ |     .zero.table               | 0x0000ed90 |                    8 |               |
+ |     .cy_signature             | 0x00013400 |                1,024 |               |
+ |   user_nvm                    | 0x0005b000 | (  0%)             0 |        32,768 |
+ |   reserved_region             | 0x00063000 | (100%)        90,112 |        90,112 |
+ |   RRAM_cm33_write             | 0x00079000 | (  0%)             0 |        12,288 |
+ |   RRAM_cm55_write             | 0x0007c000 | (  0%)             0 |        16,384 |
+ |   <unallocated>               |            |                      |       139,264 |
+  -----------------------------------------------------------------------------------
+ | SMIF0MEM1                     |            |            6,006,228 |    16,777,216 |
+ |   USER_DATA                   | 0x00000000 | (  0%)             0 |     1,048,576 |
+ |   m33s_nvm                    | 0x00100000 | (  5%)        27,068 |       524,288 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .vector_table             | 0x00000400 |                1,028 |               |
+ |     .gnu.sgstubs              | 0x00000820 |                   32 |               |
+ |     .app_code_main            | 0x00000c00 |               24,944 |               |
+ |     .ARM.exidx                | 0x00006d70 |                    8 |               |
+ |     .copy.table               | 0x00006d78 |                   24 |               |
+ |     .zero.table               | 0x00006d90 |                    8 |               |
+ |   m33s_trailer                | 0x00180000 | (  0%)             0 |       131,072 |
+ |   m33_nvm                     | 0x001a0000 | ( 66%)       346,184 |       524,288 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |              345,120 |               |
+ |     .ARM.exidx                | 0x00054820 |                    8 |               |
+ |     .copy.table               | 0x00054828 |                   24 |               |
+ |     .zero.table               | 0x00054840 |                    8 |               |
+ |   m33_trailer                 | 0x00220000 | (  0%)             0 |       131,072 |
+ |   m55_nvm                     | 0x00240000 | ( 87%)     5,632,976 |     6,488,064 |
+ |     .mcu_boot_header          | 0x00000000 |                1,024 |               |
+ |     .app_code_main            | 0x00000400 |            5,631,888 |               |
+ |     .ARM.exidx                | 0x0055f390 |                    8 |               |
+ |     .copy.table               | 0x0055f398 |                   48 |               |
+ |     .zero.table               | 0x0055f3c8 |                    8 |               |
+ |   m55_trailer                 | 0x00870000 | (  0%)             0 |        65,536 |
+ |   m33s_upgrade_slot           | 0x00880000 | (  0%)             0 |       655,360 |
+ |   m33_upgrade_slot            | 0x00920000 | (  0%)             0 |       655,360 |
+ |   m55_upgrade_slot            | 0x009c0000 | (  0%)             0 |     6,553,600 |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | SOCMEM_RAM                    |            |            3,852,696 |     5,242,880 |
+ |   m55_code_secondary          | 0x00000000 | ( 78%)       204,800 |       262,144 |
+ |     .app_code_socmem          | 0x00000000 |              204,800 |               |
+ |   m55_data_secondary          | 0x00040000 | (100%)     1,835,008 |     1,835,008 |
+ |     .cy_socmem_data           | 0x00000000 |               49,984 |               |
+ |     .heap                     | 0x0000c340 |            1,785,024 |               |
+ |   m33_m55_shared              | 0x00200000 | (100%)       131,072 |       131,072 |
+ |     .reserved_socmem          | 0x00000000 |              131,072 |               |
+ |   sram_manager_shared         | 0x00220000 | (  0%)             0 |       131,072 |
+ |   gfx_mem                     | 0x00240000 | ( 58%)     1,681,816 |     2,883,584 |
+ |     .cy_gpu_buf               | 0x00000000 |            1,681,816 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+ | SRAM                          |            |              543,221 |     1,048,576 |
+ |   extended_boot_sram_reserved | 0x00000000 | (100%)         4,096 |         4,096 |
+ |   m33s_shared                 | 0x00001000 | (  0%)             0 |         4,096 |
+ |   m33s_code                   | 0x00002000 | (  1%)         1,504 |       217,088 |
+ |     .app_code_ram             | 0x00000000 |                1,504 |               |
+ |   m33s_data                   | 0x00037000 | ( 98%)       133,120 |       135,168 |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .app_code_ram             | 0x00000354 |               16,276 |               |
+ |     .data                     | 0x00000354 |                  228 |               |
+ |     .bss                      | 0x00000438 |                  120 |               |
+ |     .noinit                   | 0x000004b0 |                  149 |               |
+ |     .heap                     | 0x00000548 |              131,768 |               |
+ |     .data                     | 0x000042e8 |                1,540 |               |
+ |     .bss                      | 0x000048ec |               26,820 |               |
+ |     .noinit                   | 0x0000b1b0 |                  149 |               |
+ |     .heap                     | 0x0000b248 |               81,336 |               |
+ |   m33_code                    | 0x00058000 | (  4%)        11,896 |       282,624 |
+ |     .app_code_ram             | 0x00000000 |               11,896 |               |
+ |   m33_data                    | 0x0009d000 | ( 99%)       391,161 |       393,216 |
+ |     .ram_vectors              | 0x00000000 |                  852 |               |
+ |     .data                     | 0x00000354 |                  504 |               |
+ |     .bss                      | 0x00000550 |               36,552 |               |
+ |     .noinit                   | 0x00009418 |                  149 |               |
+ |     .heap                     | 0x000094b0 |              353,104 |               |
+ |   m33s_allocatable_shared     | 0x000fd000 | (  0%)            12 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                   12 |               |
+ |   m33_allocatable_shared      | 0x000fe000 | ( 20%)           804 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                  804 |               |
+ |   m55_allocatable_shared      | 0x000ff000 | ( 15%)           628 |         4,096 |
+ |     .cy_sharedmem             | 0x00000000 |                  628 |               |
+ |   <unallocated>               |            |                      |             0 |
+  -----------------------------------------------------------------------------------
+
+17:55:35 Build Finished. 0 errors, 0 warnings. (took 8s.104ms)
+

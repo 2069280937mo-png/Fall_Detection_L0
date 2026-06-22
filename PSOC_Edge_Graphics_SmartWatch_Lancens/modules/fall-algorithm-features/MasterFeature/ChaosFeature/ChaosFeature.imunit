@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Imaginet>
+    <Function unit="Chaos Feature">
+        <DisplayName>Chaos Feature</DisplayName>
+        <DisplayPath>/Custom/Features</DisplayPath>
+        <Description> This function calculates the chaos.
+        </Description>
+        <Parameters>
+            <InputSocket name="input" pipe="data" description="Data to be enqueue to buffer."/>
+            <OutputSocket name="output" shape="input.shape" type="input.type" pipe="data" />
+        </Parameters>
+        <Implementations>
+            <Implementation language="C" fragment="chaos_feature.h:chaos" call="chaos_feature(input, output)">
+                <Conditional value="input.type == System.Float32" />
+                <Conditional value="output.type == System.Float32" />
+            </Implementation>
+        </Implementations>
+    </Function>
+
+</Imaginet>

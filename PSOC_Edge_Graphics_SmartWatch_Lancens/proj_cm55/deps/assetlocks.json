@@ -1,0 +1,46 @@
+[
+    {
+        "asset-name": "aws-iot-device-sdk-port",
+        "locked-commit": "release-v2.7.0"
+    },
+    {
+        "asset-name": "block-storage",
+        "locked-commit": "release-v1.3.2"
+    },
+    {
+        "asset-name": "cmsis",
+        "locked-commit": "release-v6.1.0"
+    },
+    {
+        "asset-name": "connectivity-utilities",
+        "locked-commit": "release-v4.5.2"
+    },
+    {
+        "asset-name": "core-make",
+        "locked-commit": "release-v3.8.0"
+    },
+    {
+        "asset-name": "cy-mbedtls-acceleration",
+        "locked-commit": "release-v3.0.0"
+    },
+    {
+        "asset-name": "ifx-mbedtls",
+        "locked-commit": "release-v3.6.400"
+    },
+    {
+        "asset-name": "lwip-freertos-integration",
+        "locked-commit": "release-v1.2.0"
+    },
+    {
+        "asset-name": "se-rt-services-utils",
+        "locked-commit": "release-v1.2.0"
+    },
+    {
+        "asset-name": "whd-bsp-integration",
+        "locked-commit": "release-v2.5.0"
+    },
+    {
+        "asset-name": "wifi-resources",
+        "locked-commit": "release-v3.0.0"
+    }
+]

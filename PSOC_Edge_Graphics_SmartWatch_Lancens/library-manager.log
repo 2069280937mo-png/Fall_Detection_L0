@@ -1,0 +1,1357 @@
+Loading the ModusToolbox Technology Packs and Early Access Packs
+Finished loading the ModusToolbox Technology Packs and Early Access Packs (4 ms)
+Loading the tools information
+Finished loading the tools information (31 ms)
+Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens'
+using cached data from file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbqueryapi'
+using cached data from file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/.mtbqueryapi'
+using cached data from file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/.mtbqueryapi'
+using cached data from file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/.mtbqueryapi'
+using cached data from file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/.mtbqueryapi'
+creating application information from 'get_app_info' data
+finished creating application information from 'get_app_info' data (181 ms)
+Finished loading the application data (347 ms total, 0 make)
+Loading asset repository references
+Finished loading the asset repository references (1607 ms)
+Loading the manifest data
+Online Content mode has been enabled by settings.
+Loading super manfiest files from all sources
+Getting manifests from remote and/or local sources
+Processing system manifest 'https://mtbgit.infineon.cn/raw/Infineon/mtb-super-manifest/main/mtb-super-manifest-fv2-mirror.xml'
+Downloading super manifest file 'https://mtbgit.infineon.cn/raw/Infineon/mtb-super-manifest/main/mtb-super-manifest-fv2-mirror.xml'
+Finished loading super manifest files from all sources
+Finished download of file 'https://mtbgit.infineon.cn/raw/Infineon/mtb-super-manifest/main/mtb-super-manifest-fv2-mirror.xml'
+Starting to parse super manifest with URL 'https://mtbgit.infineon.cn/raw/Infineon/mtb-super-manifest/main/mtb-super-manifest-fv2-mirror.xml'
+Finished parsing super manifest with URL 'https://mtbgit.infineon.cn/raw/Infineon/mtb-super-manifest/main/mtb-super-manifest-fv2-mirror.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Starting to parse SDK list manifest with URL 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Finished parsing SDK list manifest with URL 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Finished download of file 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Starting to parse SDK manifest with URL 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished parsing SDK manifest with URL 'https://mtbgit.infineon.cn/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished loading the manifest data (1887 ms)
+No SDK-based filtering is applied to the manifest database contents.
+For dependency records within the same domain, with the same depender ID, version, and dependee ID, the dependee with the highest version takes precedence. Discarded record(s): "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.0)[SYSTEM]". Retained record: "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.1)[SYSTEM]".
+
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+0 error(s), 0 warning(s)
+Successfully acquired the information.
+Requested to update the asset 'core-lib'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'device-db'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'core-lib'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'device-db'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'core-lib'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'device-db'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'core-lib'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+Requested to update the asset 'device-db'.
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+
+Changelog for project "proj_bootloader":
+core-lib version release-v1.5.0 removed
+device-db version release-v4.33.0 removed
+core-lib updated: changed commit from release-v1.5.0 to latest-v1.X, changed to a direct dependency
+device-db updated: changed commit from release-v4.33.0 to latest-v4.X, changed to a direct dependency
+*device-db: update from release-v4.33.0 to release-v4.34.0
+NOTE: items with * will be automatically updated because they have a "latest-vN.X" floating tag. If you don't want this automatic update, please select a specific version instead of latest-vN.X.
+
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+
+Changelog for project "proj_cm33_ns":
+core-lib version release-v1.5.0 removed
+device-db version release-v4.29.0 removed
+core-lib updated: changed commit from release-v1.5.0 to latest-v1.X, changed to a direct dependency
+device-db updated: changed commit from release-v4.29.0 to latest-v4.X, changed to a direct dependency
+*device-db: update from release-v4.29.0 to release-v4.34.0
+NOTE: items with * will be automatically updated because they have a "latest-vN.X" floating tag. If you don't want this automatic update, please select a specific version instead of latest-vN.X.
+
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+
+Changelog for project "proj_cm33_s":
+core-lib version release-v1.5.0 removed
+device-db version release-v4.29.0 removed
+core-lib updated: changed commit from release-v1.5.0 to latest-v1.X, changed to a direct dependency
+device-db updated: changed commit from release-v4.29.0 to latest-v4.X, changed to a direct dependency
+*device-db: update from release-v4.29.0 to release-v4.34.0
+NOTE: items with * will be automatically updated because they have a "latest-vN.X" floating tag. If you don't want this automatic update, please select a specific version instead of latest-vN.X.
+
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+
+Changelog for project "proj_cm55":
+core-lib version release-v1.5.0 removed
+device-db version release-v4.29.0 removed
+core-lib updated: changed commit from release-v1.5.0 to latest-v1.X, changed to a direct dependency
+device-db updated: changed commit from release-v4.29.0 to latest-v4.X, changed to a direct dependency
+*device-db: update from release-v4.29.0 to release-v4.34.0
+NOTE: items with * will be automatically updated because they have a "latest-vN.X" floating tag. If you don't want this automatic update, please select a specific version instead of latest-vN.X.
+
+Click "Update" to commit the changesUpdating project "proj_bootloader" ...
+Starting to commit changes to the filesystem and project 'proj_bootloader'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/libs/core-lib.mtb'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/libs/device-db.mtb'.
+Writing mtb file for asset 'core-lib' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/deps'.
+Writing mtb file for asset 'device-db' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/deps'.
+Git#0>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#1>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mbedtls/release-v3.6.400 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.6.400
+Git#2>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mcuboot-pse84/release-v1.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.1.0
+Git#3>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#3>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#4>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#0>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#5>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#4>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#6>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#5>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#7>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/core-lib latest-v1.X
+Git#7>Cloning into 'latest-v1.X'...
+Git#2>HEAD is now at 4819af7 Upload ifx-mcuboot-pse84 1.1.0.349 [4092]
+Git#2>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mcuboot-pse84/release-v1.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.1.0
+Finished processing ifx-mcuboot-pse84
+Git#8>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#6>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#9>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/release-v1.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.1.0
+Git#8>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#10>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Git#7>remote: Enumerating objects: 113, done.        
+Git#7>remote: Counting objects:   0% (1/113)        
+Git#7>remote: Counting objects:   1% (2/113)        
+Git#7>remote: Counting objects:   2% (3/113)        
+Git#7>remote: Counting objects:   3% (4/113)        
+Git#7>remote: Counting objects:   4% (5/113)        
+Git#7>remote: Counting objects:   5% (6/113)        
+Git#7>remote: Counting objects:   6% (7/113)        
+Git#7>remote: Counting objects:   7% (8/113)        
+Git#7>remote: Counting objects:   8% (10/113)        
+Git#7>remote: Counting objects:   9% (11/113)        
+Git#7>remote: Counting objects:  10% (12/113)        
+Git#7>remote: Counting objects:  11% (13/113)        
+Git#7>remote: Counting objects:  12% (14/113)        
+Git#7>remote: Counting objects:  13% (15/113)        
+Git#7>remote: Counting objects:  14% (16/113)        
+Git#7>remote: Counting objects:  15% (17/113)        
+Git#7>remote: Counting objects:  16% (19/113)        
+Git#7>remote: Counting objects:  17% (20/113)        
+Git#7>remote: Counting objects:  18% (21/113)        
+Git#7>remote: Counting objects:  19% (22/113)        
+Git#7>remote: Counting objects:  20% (23/113)        
+Git#7>remote: Counting objects:  21% (24/113)        
+Git#7>remote: Counting objects:  22% (25/113)        
+Git#7>remote: Counting objects:  23% (26/113)        
+Git#7>remote: Counting objects:  24% (28/113)        
+Git#7>remote: Counting objects:  25% (29/113)        
+Git#7>remote: Counting objects:  26% (30/113)        
+Git#7>remote: Counting objects:  27% (31/113)        
+Git#7>remote: Counting objects:  28% (32/113)        
+Git#7>remote: Counting objects:  29% (33/113)        
+Git#7>remote: Counting objects:  30% (34/113)        
+Git#7>remote: Counting objects:  31% (36/113)        
+Git#7>remote: Counting objects:  32% (37/113)        
+Git#7>remote: Counting objects:  33% (38/113)        
+Git#7>remote: Counting objects:  34% (39/113)        
+Git#7>remote: Counting objects:  35% (40/113)        
+Git#7>remote: Counting objects:  36% (41/113)        
+Git#7>remote: Counting objects:  37% (42/113)        
+Git#7>remote: Counting objects:  38% (43/113)        
+Git#7>remote: Counting objects:  39% (45/113)        
+Git#7>remote: Counting objects:  40% (46/113)        
+Git#7>remote: Counting objects:  41% (47/113)        
+Git#7>remote: Counting objects:  42% (48/113)        
+Git#7>remote: Counting objects:  43% (49/113)        
+Git#7>remote: Counting objects:  44% (50/113)        
+Git#7>remote: Counting objects:  45% (51/113)        
+Git#7>remote: Counting objects:  46% (52/113)        
+Git#7>remote: Counting objects:  47% (54/113)        
+Git#7>remote: Counting objects:  48% (55/113)        
+Git#7>remote: Counting objects:  49% (56/113)        
+Git#7>remote: Counting objects:  50% (57/113)        
+Git#7>remote: Counting objects:  51% (58/113)        
+Git#7>remote: Counting objects:  52% (59/113)        
+Git#7>remote: Counting objects:  53% (60/113)        
+Git#7>remote: Counting objects:  54% (62/113)        
+Git#7>remote: Counting objects:  55% (63/113)        
+Git#7>remote: Counting objects:  56% (64/113)        
+Git#7>remote: Counting objects:  57% (65/113)        
+Git#7>remote: Counting objects:  58% (66/113)        
+Git#7>remote: Counting objects:  59% (67/113)        
+Git#7>remote: Counting objects:  60% (68/113)        
+Git#7>remote: Counting objects:  61% (69/113)        
+Git#7>remote: Counting objects:  62% (71/113)        
+Git#7>remote: Counting objects:  63% (72/113)        
+Git#7>remote: Counting objects:  64% (73/113)        
+Git#7>remote: Counting objects:  65% (74/113)        
+Git#7>remote: Counting objects:  66% (75/113)        
+Git#7>remote: Counting objects:  67% (76/113)        
+Git#7>remote: Counting objects:  68% (77/113)        
+Git#7>remote: Counting objects:  69% (78/113)        
+Git#7>remote: Counting objects:  70% (80/113)        
+Git#7>remote: Counting objects:  71% (81/113)        
+Git#7>remote: Counting objects:  72% (82/113)        
+Git#7>remote: Counting objects:  73% (83/113)        
+Git#7>remote: Counting objects:  74% (84/113)        
+Git#7>remote: Counting objects:  75% (85/113)        
+Git#7>remote: Counting objects:  76% (86/113)        
+Git#7>remote: Counting objects:  77% (88/113)        
+Git#7>remote: Counting objects:  78% (89/113)        
+Git#7>remote: Counting objects:  79% (90/113)        
+Git#7>remote: Counting objects:  80% (91/113)        
+Git#7>remote: Counting objects:  81% (92/113)        
+Git#7>remote: Counting objects:  82% (93/113)        
+Git#7>remote: Counting objects:  83% (94/113)        
+Git#7>remote: Counting objects:  84% (95/113)        
+Git#7>remote: Counting objects:  85% (97/113)        
+Git#7>remote: Counting objects:  86% (98/113)        
+Git#7>remote: Counting objects:  87% (99/113)        
+Git#7>remote: Counting objects:  88% (100/113)        
+Git#7>remote: Counting objects:  89% (101/113)        
+Git#7>remote: Counting objects:  90% (102/113)        
+Git#7>remote: Counting objects:  91% (103/113)        
+Git#7>remote: Counting objects:  92% (104/113)        
+Git#7>remote: Counting objects:  93% (106/113)        
+Git#7>remote: Counting objects:  94% (107/113)        
+Git#7>remote: Counting objects:  95% (108/113)        
+Git#7>remote: Counting objects:  96% (109/113)        
+Git#7>remote: Counting objects:  97% (110/113)        
+Git#7>remote: Counting objects:  98% (111/113)        
+Git#7>remote: Counting objects:  99% (112/113)        
+Git#7>remote: Counting objects: 100% (113/113)        
+Git#7>remote: Counting objects: 100% (113/113), done.        
+Git#7>remote: Compressing objects:   1% (1/77)        
+Git#7>remote: Compressing objects:   2% (2/77)        
+Git#7>remote: Compressing objects:   3% (3/77)        
+Git#7>remote: Compressing objects:   5% (4/77)        
+Git#7>remote: Compressing objects:   6% (5/77)        
+Git#7>remote: Compressing objects:   7% (6/77)        
+Git#7>remote: Compressing objects:   9% (7/77)        
+Git#7>remote: Compressing objects:  10% (8/77)        
+Git#7>remote: Compressing objects:  11% (9/77)        
+Git#7>remote: Compressing objects:  12% (10/77)        
+Git#7>remote: Compressing objects:  14% (11/77)        
+Git#7>remote: Compressing objects:  15% (12/77)        
+Git#7>remote: Compressing objects:  16% (13/77)        
+Git#7>remote: Compressing objects:  18% (14/77)        
+Git#7>remote: Compressing objects:  19% (15/77)        
+Git#7>remote: Compressing objects:  20% (16/77)        
+Git#7>remote: Compressing objects:  22% (17/77)        
+Git#7>remote: Compressing objects:  23% (18/77)        
+Git#7>remote: Compressing objects:  24% (19/77)        
+Git#7>remote: Compressing objects:  25% (20/77)        
+Git#7>remote: Compressing objects:  27% (21/77)        
+Git#7>remote: Compressing objects:  28% (22/77)        
+Git#7>remote: Compressing objects:  29% (23/77)        
+Git#7>remote: Compressing objects:  31% (24/77)        
+Git#7>remote: Compressing objects:  32% (25/77)        
+Git#7>remote: Compressing objects:  33% (26/77)        
+Git#7>remote: Compressing objects:  35% (27/77)        
+Git#7>remote: Compressing objects:  36% (28/77)        
+Git#7>remote: Compressing objects:  37% (29/77)        
+Git#7>remote: Compressing objects:  38% (30/77)        
+Git#7>remote: Compressing objects:  40% (31/77)        
+Git#7>remote: Compressing objects:  41% (32/77)        
+Git#7>remote: Compressing objects:  42% (33/77)        
+Git#7>remote: Compressing objects:  44% (34/77)        
+Git#7>remote: Compressing objects:  45% (35/77)        
+Git#7>remote: Compressing objects:  46% (36/77)        
+Git#7>remote: Compressing objects:  48% (37/77)        
+Git#7>remote: Compressing objects:  49% (38/77)        
+Git#7>remote: Compressing objects:  50% (39/77)        
+Git#7>remote: Compressing objects:  51% (40/77)        
+Git#7>remote: Compressing objects:  53% (41/77)        
+Git#7>remote: Compressing objects:  54% (42/77)        
+Git#7>remote: Compressing objects:  55% (43/77)        
+Git#7>remote: Compressing objects:  57% (44/77)        
+Git#7>remote: Compressing objects:  58% (45/77)        
+Git#7>remote: Compressing objects:  59% (46/77)        
+Git#7>remote: Compressing objects:  61% (47/77)        
+Git#7>remote: Compressing objects:  62% (48/77)        
+Git#7>remote: Compressing objects:  63% (49/77)        
+Git#7>remote: Compressing objects:  64% (50/77)        
+Git#7>remote: Compressing objects:  66% (51/77)        
+Git#7>remote: Compressing objects:  67% (52/77)        
+Git#7>remote: Compressing objects:  68% (53/77)        
+Git#7>remote: Compressing objects:  70% (54/77)        
+Git#7>remote: Compressing objects:  71% (55/77)        
+Git#7>remote: Compressing objects:  72% (56/77)        
+Git#7>remote: Compressing objects:  74% (57/77)        
+Git#7>remote: Compressing objects:  75% (58/77)        
+Git#7>remote: Compressing objects:  76% (59/77)        
+Git#7>remote: Compressing objects:  77% (60/77)        
+Git#7>remote: Compressing objects:  79% (61/77)        
+Git#7>remote: Compressing objects:  80% (62/77)        
+Git#7>remote: Compressing objects:  81% (63/77)        
+Git#7>remote: Compressing objects:  83% (64/77)        
+Git#7>remote: Compressing objects:  84% (65/77)        
+Git#7>remote: Compressing objects:  85% (66/77)        
+Git#7>remote: Compressing objects:  87% (67/77)        
+Git#7>remote: Compressing objects:  88% (68/77)        
+Git#7>remote: Compressing objects:  89% (69/77)        
+Git#7>remote: Compressing objects:  90% (70/77)        
+Git#7>remote: Compressing objects:  92% (71/77)        
+Git#7>remote: Compressing objects:  93% (72/77)        
+Git#7>remote: Compressing objects:  94% (73/77)        
+Git#7>remote: Compressing objects:  96% (74/77)        
+Git#7>remote: Compressing objects:  97% (75/77)        
+Git#7>remote: Compressing objects:  98% (76/77)        
+Git#7>remote: Compressing objects: 100% (77/77)        
+Git#7>remote: Compressing objects: 100% (77/77), done.        
+Git#7>remote: Total 113 (delta 35), reused 113 (delta 35), pack-reused 0 (from 0)        
+Git#7>Receiving objects:   0% (1/113)
+Git#7>Receiving objects:   1% (2/113)
+Git#7>Receiving objects:   2% (3/113)
+Git#7>Receiving objects:   3% (4/113)
+Git#7>Receiving objects:   4% (5/113)
+Git#7>Receiving objects:   5% (6/113)
+Git#7>Receiving objects:   6% (7/113)
+Git#7>Receiving objects:   7% (8/113)
+Git#7>Receiving objects:   8% (10/113)
+Git#7>Receiving objects:   9% (11/113)
+Git#7>Receiving objects:  10% (12/113)
+Git#7>Receiving objects:  11% (13/113)
+Git#7>Receiving objects:  12% (14/113)
+Git#7>Receiving objects:  13% (15/113)
+Git#7>Receiving objects:  14% (16/113)
+Git#7>Receiving objects:  15% (17/113)
+Git#7>Receiving objects:  16% (19/113)
+Git#7>Receiving objects:  17% (20/113)
+Git#7>Receiving objects:  18% (21/113)
+Git#7>Receiving objects:  19% (22/113)
+Git#7>Receiving objects:  20% (23/113)
+Git#7>Receiving objects:  21% (24/113)
+Git#7>Receiving objects:  22% (25/113)
+Git#7>Receiving objects:  23% (26/113)
+Git#7>Receiving objects:  24% (28/113)
+Git#7>Receiving objects:  25% (29/113)
+Git#7>Receiving objects:  26% (30/113)
+Git#7>Receiving objects:  27% (31/113)
+Git#7>Receiving objects:  28% (32/113)
+Git#7>Receiving objects:  29% (33/113)
+Git#7>Receiving objects:  30% (34/113)
+Git#7>Receiving objects:  31% (36/113)
+Git#7>Receiving objects:  32% (37/113)
+Git#7>Receiving objects:  33% (38/113)
+Git#7>Receiving objects:  34% (39/113)
+Git#7>Receiving objects:  35% (40/113)
+Git#7>Receiving objects:  36% (41/113)
+Git#7>Receiving objects:  37% (42/113)
+Git#7>Receiving objects:  38% (43/113)
+Git#7>Receiving objects:  39% (45/113)
+Git#7>Receiving objects:  40% (46/113)
+Git#7>Receiving objects:  41% (47/113)
+Git#7>Receiving objects:  42% (48/113)
+Git#7>Receiving objects:  43% (49/113)
+Git#7>Receiving objects:  44% (50/113)
+Git#7>Receiving objects:  45% (51/113)
+Git#7>Receiving objects:  46% (52/113)
+Git#7>Receiving objects:  47% (54/113)
+Git#7>Receiving objects:  48% (55/113)
+Git#7>Receiving objects:  49% (56/113)
+Git#7>Receiving objects:  50% (57/113)
+Git#7>Receiving objects:  51% (58/113)
+Git#7>Receiving objects:  52% (59/113)
+Git#7>Receiving objects:  53% (60/113)
+Git#7>Receiving objects:  54% (62/113)
+Git#7>Receiving objects:  55% (63/113)
+Git#7>Receiving objects:  56% (64/113)
+Git#7>Receiving objects:  57% (65/113)
+Git#7>Receiving objects:  58% (66/113)
+Git#7>Receiving objects:  59% (67/113)
+Git#7>Receiving objects:  60% (68/113)
+Git#7>Receiving objects:  61% (69/113)
+Git#7>Receiving objects:  62% (71/113)
+Git#7>Receiving objects:  63% (72/113)
+Git#7>Receiving objects:  64% (73/113)
+Git#7>Receiving objects:  65% (74/113)
+Git#7>Receiving objects:  66% (75/113)
+Git#7>Receiving objects:  67% (76/113)
+Git#7>Receiving objects:  68% (77/113)
+Git#7>Receiving objects:  69% (78/113)
+Git#7>Receiving objects:  70% (80/113)
+Git#7>Receiving objects:  71% (81/113)
+Git#7>Receiving objects:  72% (82/113)
+Git#7>Receiving objects:  73% (83/113)
+Git#7>Receiving objects:  74% (84/113)
+Git#7>Receiving objects:  75% (85/113)
+Git#7>Receiving objects:  76% (86/113)
+Git#7>Receiving objects:  77% (88/113)
+Git#7>Receiving objects:  78% (89/113)
+Git#7>Receiving objects:  79% (90/113)
+Git#7>Receiving objects:  80% (91/113)
+Git#7>Receiving objects:  81% (92/113)
+Git#7>Receiving objects:  82% (93/113)
+Git#7>Receiving objects:  83% (94/113)
+Git#7>Receiving objects:  84% (95/113)
+Git#7>Receiving objects:  85% (97/113)
+Git#7>Receiving objects:  86% (98/113)
+Git#7>Receiving objects:  87% (99/113)
+Git#7>Receiving objects:  88% (100/113)
+Git#7>Receiving objects:  89% (101/113)
+Git#7>Receiving objects:  90% (102/113)
+Git#7>Receiving objects:  91% (103/113)
+Git#7>Receiving objects:  92% (104/113)
+Git#7>Receiving objects:  93% (106/113)
+Git#7>Receiving objects:  94% (107/113)
+Git#7>Receiving objects:  95% (108/113)
+Git#7>Receiving objects:  96% (109/113)
+Git#7>Receiving objects:  97% (110/113)
+Git#7>Receiving objects:  98% (111/113)
+Git#7>Receiving objects:  99% (112/113)
+Git#7>Receiving objects: 100% (113/113)
+Git#7>Receiving objects: 100% (113/113), 19.34 KiB | 3.22 MiB/s, done.
+Git#7>Resolving deltas:   0% (0/35)
+Git#7>Resolving deltas:   2% (1/35)
+Git#7>Resolving deltas:   5% (2/35)
+Git#7>Resolving deltas:   8% (3/35)
+Git#7>Resolving deltas:  14% (5/35)
+Git#7>Resolving deltas:  17% (6/35)
+Git#7>Resolving deltas:  20% (7/35)
+Git#7>Resolving deltas:  22% (8/35)
+Git#7>Resolving deltas:  31% (11/35)
+Git#7>Resolving deltas:  34% (12/35)
+Git#7>Resolving deltas:  37% (13/35)
+Git#7>Resolving deltas:  42% (15/35)
+Git#7>Resolving deltas:  45% (16/35)
+Git#7>Resolving deltas:  48% (17/35)
+Git#7>Resolving deltas:  51% (18/35)
+Git#7>Resolving deltas:  54% (19/35)
+Git#7>Resolving deltas:  57% (20/35)
+Git#7>Resolving deltas:  60% (21/35)
+Git#7>Resolving deltas:  62% (22/35)
+Git#7>Resolving deltas:  65% (23/35)
+Git#7>Resolving deltas:  68% (24/35)
+Git#7>Resolving deltas:  71% (25/35)
+Git#7>Resolving deltas:  74% (26/35)
+Git#7>Resolving deltas:  77% (27/35)
+Git#7>Resolving deltas:  80% (28/35)
+Git#7>Resolving deltas:  85% (30/35)
+Git#7>Resolving deltas:  88% (31/35)
+Git#7>Resolving deltas:  91% (32/35)
+Git#7>Resolving deltas:  94% (33/35)
+Git#7>Resolving deltas:  97% (34/35)
+Git#7>Resolving deltas: 100% (35/35)
+Git#7>Resolving deltas: 100% (35/35), done.
+Git#7>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/core-lib latest-v1.X
+Git#11>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Git#11>HEAD is now at 70dee10 Upload core-make [4450]
+Git#11>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Finished processing core-make
+Git#12>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cy-mbedtls-acceleration/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Git#9>HEAD is now at d4d7f34 Upload async-transfer [4092]
+Git#9>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/release-v1.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.1.0
+Finished processing async-transfer
+Git#13>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Git#12>HEAD is now at 2113c18 Upload cy-mbedtls-acceleration 3.0.0.1739 [3998]
+Git#12>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cy-mbedtls-acceleration/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Finished processing cy-mbedtls-acceleration
+Git#14>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#1>HEAD is now at 0eb1515 Upload ifx-mbedtls 3.6.400.1302 [4092]
+Git#1>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mbedtls/release-v3.6.400 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.6.400
+Finished processing ifx-mbedtls
+Git#15>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#15>HEAD is now at cfa4630 Upload bt-fw-ifx-cyw55500a1 3.1.0.2808 [3780]
+Git#15>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing bt-fw-ifx-cyw55500a1
+Git#16>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#16>HEAD is now at 760f477 Upload mtb-ipc [4394]
+Git#16>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-ipc
+Git#17>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#17>HEAD is now at 5ebea03 Upload mtb-srf [4092]
+Git#17>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-srf
+Git#18>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#18>HEAD is now at b12aaf1 Upload retarget-io [4394]
+Git#18>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing retarget-io
+Git#19>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Git#13>HEAD is now at 5da8010 Upload se-rt-services-utils 1.2.0.1210 [4002]
+Git#13>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Finished processing se-rt-services-utils
+Git#20>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#20>Updating files:  17% (14/79)
+Git#20>Updating files:  18% (15/79)
+Git#20>Updating files:  20% (16/79)
+Git#20>Updating files:  21% (17/79)
+Git#20>Updating files:  22% (18/79)
+Git#20>Updating files:  24% (19/79)
+Git#20>Updating files:  25% (20/79)
+Git#20>Updating files:  26% (21/79)
+Git#20>Updating files:  27% (22/79)
+Git#20>Updating files:  29% (23/79)
+Git#20>Updating files:  30% (24/79)
+Git#20>Updating files:  31% (25/79)
+Git#20>Updating files:  32% (26/79)
+Git#20>Updating files:  34% (27/79)
+Git#20>Updating files:  35% (28/79)
+Git#20>Updating files:  36% (29/79)
+Git#20>Updating files:  37% (30/79)
+Git#20>Updating files:  39% (31/79)
+Git#20>Updating files:  40% (32/79)
+Git#20>Updating files:  41% (33/79)
+Git#20>Updating files:  43% (34/79)
+Git#20>Updating files:  44% (35/79)
+Git#20>Updating files:  45% (36/79)
+Git#20>Updating files:  46% (37/79)
+Git#20>Updating files:  48% (38/79)
+Git#20>Updating files:  49% (39/79)
+Git#20>Updating files:  50% (40/79)
+Git#20>Updating files:  51% (41/79)
+Git#10>HEAD is now at d00730d Upload cmsis 6.1.0.171 [3998]
+Git#10>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Finished processing cmsis
+Git#20>Updating files:  53% (42/79)
+Git#20>Updating files:  54% (43/79)
+Git#20>Updating files:  55% (44/79)
+Git#20>Updating files:  56% (45/79)
+Git#20>Updating files:  58% (46/79)
+Git#20>Updating files:  59% (47/79)
+Git#20>Updating files:  60% (48/79)
+Git#20>Updating files:  62% (49/79)
+Git#20>Updating files:  63% (50/79)
+Git#20>Updating files:  64% (51/79)
+Git#20>Updating files:  65% (52/79)
+Git#20>Updating files:  67% (53/79)
+Git#20>Updating files:  68% (54/79)
+Git#20>Updating files:  69% (55/79)
+Git#20>Updating files:  70% (56/79)
+Git#20>Updating files:  72% (57/79)
+Git#20>Updating files:  73% (58/79)
+Git#20>Updating files:  74% (59/79)
+Git#20>Updating files:  75% (60/79)
+Git#20>Updating files:  77% (61/79)
+Git#20>Updating files:  78% (62/79)
+Git#20>Updating files:  79% (63/79)
+Git#20>Updating files:  81% (64/79)
+Git#20>Updating files:  82% (65/79)
+Git#20>Updating files:  83% (66/79)
+Git#20>Updating files:  84% (67/79)
+Git#20>Updating files:  86% (68/79)
+Git#20>Updating files:  87% (69/79)
+Git#20>Updating files:  88% (70/79)
+Git#20>Updating files:  89% (71/79)
+Git#20>Updating files:  91% (72/79)
+Git#20>Updating files:  92% (73/79)
+Git#20>Updating files:  93% (74/79)
+Git#20>Updating files:  94% (75/79)
+Git#20>Updating files:  96% (76/79)
+Git#20>Updating files:  97% (77/79)
+Git#20>Updating files:  98% (78/79)
+Git#20>Updating files: 100% (79/79)
+Git#20>Updating files: 100% (79/79), done.
+Git#20>HEAD is now at 7c85992 Upload core-lib [4092]
+Git#20>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing core-lib
+Git#19>HEAD is now at 8f577aaf Upload device-db 4.34.0.9502 [4379]
+Git#19>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Finished processing device-db
+Git#14>HEAD is now at 8a30e35 Upload mtb-dsl-pse8xxgp 1.2.0.895 [4394]
+Git#14>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-dsl-pse8xxgp
+Successfully committed changes to the project 'proj_bootloader'.
+0 error(s), 0 warning(s)
+Successfully updated project "proj_bootloader"
+Updating project "proj_cm33_ns" ...
+Starting to commit changes to the filesystem and project 'proj_cm33_ns'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/libs/core-lib.mtb'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/libs/device-db.mtb'.
+Writing mtb file for asset 'core-lib' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/deps'.
+Writing mtb file for asset 'device-db' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/deps'.
+Git#21>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#22>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#23>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack-integration/latest-v7.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#24>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack/latest-v5.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#21>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#25>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/command-console/latest-v6.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#22>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#26>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/http-client/release-v1.8.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.1
+Git#23>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack-integration/latest-v7.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#27>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/kv-store/release-v2.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.2.0
+Git#24>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack/latest-v5.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#28>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lpa/release-v5.8.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v5.8.1
+Git#25>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/command-console/latest-v6.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#29>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-network-interface-integration/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#29>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-network-interface-integration/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#30>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mqtt/release-v4.7.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.7.0
+Git#27>HEAD is now at d783ab9 Upload kv-store [4092]
+Git#27>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/kv-store/release-v2.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.2.0
+Finished processing kv-store
+Git#31>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#31>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#32>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#32>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#33>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#33>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#34>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ota-bootloader-abstraction/release-v1.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.0
+Git#26>HEAD is now at c5f3d12 Upload http-client 1.8.1.870 [4092]
+Git#26>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/http-client/release-v1.8.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.1
+Finished processing http-client
+Git#35>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ota-update/release-v4.5.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.5.1
+Git#30>HEAD is now at 967452a Upload mqtt 4.7.0.1744 [3998]
+Git#30>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mqtt/release-v4.7.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.7.0
+Finished processing mqtt
+Git#36>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#36>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#37>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/secure-sockets/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#37>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/secure-sockets/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#38>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/serial-memory/release-v3.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.1.0
+Git#38>HEAD is now at ae90b88 Upload serial-memory [4092]
+Git#38>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/serial-memory/release-v3.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.1.0
+Finished processing serial-memory
+Git#39>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-connection-manager/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#39>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-connection-manager/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#40>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-core-freertos-lwip-mbedtls/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#40>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-core-freertos-lwip-mbedtls/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#41>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-host-driver/latest-v5.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#41>From https://mtbgit.infineon.cn/cypresssemiconductorco/wifi-host-driver
+Git#41> * [new branch]      master     -> master
+Git#41>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-host-driver/latest-v5.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#42>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wpa3-external-supplicant/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#42>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wpa3-external-supplicant/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#43>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#28>HEAD is now at 5342fe8 Upload lpa 5.8.1.5733 [4214]
+Git#28>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lpa/release-v5.8.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v5.8.1
+Finished processing lpa
+Git#44>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#43>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#45>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/release-v1.12.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.12.0
+Git#44>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#46>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress 202103.00
+Git#35>HEAD is now at 3257ce8 Upload ota-update 4.5.1.1228 [4092]
+Git#35>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ota-update/release-v4.5.1 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.5.1
+Finished processing ota-update
+Git#47>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-port/release-v2.7.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.7.0
+Git#34>HEAD is now at b2d78ca Upload ota-bootloader-abstraction 1.8.0.669 [4092]
+Git#34>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ota-bootloader-abstraction/release-v1.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.0
+Finished processing ota-bootloader-abstraction
+Git#48>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/block-storage/release-v1.3.2 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.3.2
+Git#45>HEAD is now at 1b07347 Upload abstraction-rtos [4092]
+Git#45>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/release-v1.12.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.12.0
+Finished processing abstraction-rtos
+Git#49>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/release-v1.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.0
+Git#47>HEAD is now at d059558 Upload aws-iot-device-sdk-port 2.7.0.529 [3998]
+Git#47>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-port/release-v2.7.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.7.0
+Finished processing aws-iot-device-sdk-port
+Git#50>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Git#48>HEAD is now at fa2b18f Upload block-storage [4092]
+Git#48>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/block-storage/release-v1.3.2 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.3.2
+Finished processing block-storage
+Git#51>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/connectivity-utilities/release-v4.5.2 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.5.2
+Git#50>HEAD is now at d00730d Upload cmsis 6.1.0.171 [3998]
+Git#50>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Finished processing cmsis
+Git#52>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Git#52>HEAD is now at 70dee10 Upload core-make [4450]
+Git#52>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Finished processing core-make
+Git#53>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cy-mbedtls-acceleration/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Git#53>HEAD is now at 2113c18 Upload cy-mbedtls-acceleration 3.0.0.1739 [3998]
+Git#53>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cy-mbedtls-acceleration/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Finished processing cy-mbedtls-acceleration
+Git#54>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/release-v10.6.202 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v10.6.202
+Git#49>HEAD is now at 5e534ad Upload clib-support [4092]
+Git#49>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/release-v1.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.8.0
+Finished processing clib-support
+Git#55>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mbedtls/release-v3.6.400 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.6.400
+Git#55>HEAD is now at 0eb1515 Upload ifx-mbedtls 3.6.400.1302 [4092]
+Git#55>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/ifx-mbedtls/release-v3.6.400 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.6.400
+Finished processing ifx-mbedtls
+Git#56>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-freertos-integration/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Git#56>HEAD is now at d06f395 Upload lwip-freertos-integration 1.2.0.56 [3998]
+Git#56>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-freertos-integration/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Finished processing lwip-freertos-integration
+Git#57>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip/STABLE-2_1_2_RELEASE -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress STABLE-2_1_2_RELEASE
+Git#54>HEAD is now at 8a19c8d Upload freertos [4326]
+Git#54>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/release-v10.6.202 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v10.6.202
+Finished processing freertos
+Git#58>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Git#58>HEAD is now at 5da8010 Upload se-rt-services-utils 1.2.0.1210 [4002]
+Git#58>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Finished processing se-rt-services-utils
+Git#59>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/whd-bsp-integration/release-v2.5.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.5.0
+Git#59>HEAD is now at c972383 Upload whd-bsp-integration [4092]
+Git#59>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/whd-bsp-integration/release-v2.5.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v2.5.0
+Finished processing whd-bsp-integration
+Git#60>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-resources/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Git#60>HEAD is now at c89862c Upload wifi-resources 3.0.0.647 [4212]
+M	nvram/COMPONENT_WIFI6/COMPONENT_55500/COMPONENT_CYW55513_MOD_PSE84_SOM/cyw55513modpse84som_rev3.txt
+Git#60>
+Git#60>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-resources/release-v3.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.0.0
+Finished processing wifi-resources
+Git#61>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#51>HEAD is now at 369f1de Upload connectivity-utilities 4.5.2.1426 [3998]
+Git#51>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/connectivity-utilities/release-v4.5.2 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v4.5.2
+Finished processing connectivity-utilities
+Git#62>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#62>HEAD is now at cfa4630 Upload bt-fw-ifx-cyw55500a1 3.1.0.2808 [3780]
+Git#62>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing bt-fw-ifx-cyw55500a1
+Git#63>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack-integration/latest-v7.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v7.X
+Git#57>HEAD is now at 159e31b6 Prepare 2.1.2 release
+Git#57>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip/STABLE-2_1_2_RELEASE -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress STABLE-2_1_2_RELEASE
+Finished processing lwip
+Git#64>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack/latest-v5.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v5.X
+Git#61>HEAD is now at d4d7f34 Upload async-transfer [4092]
+Git#61>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing async-transfer
+Git#65>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/command-console/latest-v6.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v6.X
+Git#65>HEAD is now at f0f4f26 Upload command-console 6.4.0.1930 [4394]
+Git#65>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/command-console/latest-v6.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v6.X
+Finished processing command-console
+Git#66>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-network-interface-integration/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#63>HEAD is now at 7fb19ea Upload btstack-integration 7.0.0.3311 [4323]
+Git#63>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack-integration/latest-v7.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v7.X
+Finished processing btstack-integration
+Git#67>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#67>HEAD is now at 8a30e35 Upload mtb-dsl-pse8xxgp 1.2.0.895 [4394]
+Git#67>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-dsl-pse8xxgp
+Git#68>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#68>HEAD is now at 760f477 Upload mtb-ipc [4394]
+Git#68>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-ipc
+Git#69>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#69>HEAD is now at 5ebea03 Upload mtb-srf [4092]
+Git#69>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-srf
+Git#70>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#70>HEAD is now at b12aaf1 Upload retarget-io [4394]
+Git#70>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing retarget-io
+Git#71>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/secure-sockets/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#71>HEAD is now at 48178fc Upload secure-sockets 3.12.1.3558 [4394]
+Git#71>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/secure-sockets/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing secure-sockets
+Git#72>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-connection-manager/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Git#72>HEAD is now at 6705d3a Upload wifi-connection-manager 4.1.0.0 [4394]
+Git#72>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-connection-manager/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Finished processing wifi-connection-manager
+Git#73>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-core-freertos-lwip-mbedtls/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#73>HEAD is now at 6073af0 Upload wifi-core-freertos-lwip-mbedtls 3.1.1.272 [4459]
+Git#73>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-core-freertos-lwip-mbedtls/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing wifi-core-freertos-lwip-mbedtls
+Git#74>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-host-driver/latest-v5.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v5.X
+Git#66>HEAD is now at ff858e9 Upload lwip-network-interface-integration 1.7.1.473 [4459]
+Git#66>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lwip-network-interface-integration/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing lwip-network-interface-integration
+Git#75>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wpa3-external-supplicant/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#74>HEAD is now at 3d70803 Upload wifi-host-driver 5.0.8.29128 [4394]
+Git#74>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wifi-host-driver/latest-v5.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v5.X
+Finished processing wifi-host-driver
+Git#76>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#75>HEAD is now at 61ab33c Upload wpa3-external-supplicant 1.3.1.210 [4394]
+Git#75>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/wpa3-external-supplicant/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing wpa3-external-supplicant
+Git#77>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Git#76>HEAD is now at 7c85992 Upload core-lib [4092]
+Git#76>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing core-lib
+Git#77>HEAD is now at 8f577aaf Upload device-db 4.34.0.9502 [4379]
+Git#77>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Finished processing device-db
+Git#46>HEAD is now at 01150a0 Update release workflows to run on Ubuntu 18.04 runners (#1575)
+Git#46>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress 202103.00
+Git#78>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00 -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Submodule path 'demos/jobs/jobs_demo_mosquitto/libmosquitto': checked out '0bdf630c2757047dcbf1fd3ad6b7a245addd87fa'
+Git#78>
+Submodule path 'libraries/3rdparty/CMock': checked out '150573c742ce15061a0b675aa0f8e29c85008062'
+Git#78>
+Submodule path 'libraries/aws/device-defender-for-aws-iot-embedded-sdk': checked out '548b4688b26d16d0e6134d7d93dcbae103994e40'
+Git#78>
+Submodule path 'libraries/aws/device-shadow-for-aws-iot-embedded-sdk': checked out 'ff5a3e174ca8f805051c14d9c15b500196e3f79a'
+Git#78>
+Submodule path 'libraries/aws/jobs-for-aws-iot-embedded-sdk': checked out '19788445bca7f8f85167c83ac12379d3d1022295'
+Git#78>
+Submodule path 'libraries/aws/ota-for-aws-iot-embedded-sdk': checked out '666241d0f643b07d5146a3715b649d80f8135e0b'
+Git#78>
+Submodule path 'libraries/standard/backoffAlgorithm': checked out '741697917a5b9264cd5c11e54e23ce3fe3472636'
+Git#78>
+Submodule path 'libraries/standard/coreHTTP': checked out '88c836c18f46c5ab862810f56b023ecb2ddf7b7b'
+Git#78>
+Submodule path 'libraries/standard/coreJSON': checked out '19b48dbf1b1f8753d61d8e2916137904ce12b293'
+Git#78>
+Submodule path 'libraries/standard/coreMQTT': checked out 'ffb68182abfab5e2b9df6ac24b17e3e0fec7b67f'
+Git#78>
+Submodule path 'libraries/standard/corePKCS11': checked out 'a739b86f90bde81aeea19dab6315250983730211'
+Git#78>
+Git#78>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00 -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#79>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/3rdparty/CMock -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Submodule path 'vendor/c_exception': checked out '71b47be7c950f1bf5f7e5303779fa99a16224bb6'
+Git#79>
+Submodule path 'vendor/unity': checked out 'cf949f45ca6d172a177b00da21310607b97bc7a7'
+Git#79>
+Git#79>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/3rdparty/CMock -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#80>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/device-defender-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#80>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#80>Skipping submodule 'test/cbmc/litani'
+Git#80>Skipping submodule 'test/unit-test/Unity'
+Git#80>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/device-defender-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#81>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/device-shadow-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#81>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#81>Skipping submodule 'test/cbmc/litani'
+Git#81>Skipping submodule 'test/unit-test/CMock'
+Git#81>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/device-shadow-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#82>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/jobs-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#64>HEAD is now at a63cf56 Upload btstack 5.0.3.24836 [4512]
+Git#64>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/btstack/latest-v5.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v5.X
+Finished processing btstack
+Git#82>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#82>Skipping submodule 'test/cbmc/litani'
+Git#82>Skipping submodule 'test/unit-test/Unity'
+Git#82>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/jobs-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#83>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/ota-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#83>Skipping submodule 'test/unit-test/CMock'
+Submodule path 'source/dependency/3rdparty/tinycbor': checked out '9924cfed3b95ad6de299ae675064430fdb886216'
+Git#83>
+Submodule path 'source/dependency/coreJSON': checked out '97a906a2761b71434ffa9d838cd0500543b7dadc'
+Git#83>
+Git#83>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/ota-for-aws-iot-embedded-sdk -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#84>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/backoffAlgorithm -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#84>Skipping submodule 'test/unit-test/Unity'
+Git#84>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/backoffAlgorithm -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#85>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreHTTP -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#85>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#85>Skipping submodule 'test/cbmc/litani'
+Git#85>Skipping submodule 'test/unit-test/CMock'
+Submodule path 'source/dependency/3rdparty/http_parser': checked out 'ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d'
+Git#85>
+Git#85>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreHTTP -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#86>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreJSON -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#86>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#86>Skipping submodule 'test/cbmc/litani'
+Git#86>Skipping submodule 'test/unit-test/Unity'
+Git#86>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreJSON -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#87>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreMQTT -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#87>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#87>Skipping submodule 'test/cbmc/litani'
+Git#87>Skipping submodule 'test/unit-test/CMock'
+Git#87>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/coreMQTT -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#88>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/corePKCS11 -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#88>Skipping submodule 'source/dependency/3rdparty/mbedtls'
+Git#88>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#88>Skipping submodule 'test/cbmc/litani'
+Git#88>Skipping submodule 'test/unit-test/CMock'
+Submodule path 'source/dependency/3rdparty/pkcs11': checked out '9304ef6842d08d881ccd1daa8d3a428f3a9671ee'
+Git#88>
+Git#88>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/standard/corePKCS11 -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#89>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/ota-for-aws-iot-embedded-sdk/source/dependency/coreJSON -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Git#89>Skipping submodule 'test/cbmc/aws-templates-for-cbmc-proofs'
+Git#89>Skipping submodule 'test/cbmc/litani'
+Git#89>Skipping submodule 'test/unit-test/Unity'
+Git#89>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/aws-iot-device-sdk-embedded-C/202103.00/libraries/aws/ota-for-aws-iot-embedded-sdk/source/dependency/coreJSON -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com -c protocol.file.allow=always submodule update --init --force
+Finished processing aws-iot-device-sdk-embedded-C
+Successfully committed changes to the project 'proj_cm33_ns'.
+0 error(s), 0 warning(s)
+Successfully updated project "proj_cm33_ns"
+Updating project "proj_cm33_s" ...
+Starting to commit changes to the filesystem and project 'proj_cm33_s'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/libs/core-lib.mtb'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/libs/device-db.mtb'.
+Writing mtb file for asset 'core-lib' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/deps'.
+Writing mtb file for asset 'device-db' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/deps'.
+Git#90>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#91>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#92>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#93>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#91>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#94>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#93>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#95>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#92>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#96>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#90>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#97>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Git#97>HEAD is now at d00730d Upload cmsis 6.1.0.171 [3998]
+Git#97>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Finished processing cmsis
+Git#98>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Git#98>HEAD is now at 70dee10 Upload core-make [4450]
+Git#98>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Finished processing core-make
+Git#99>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Git#94>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#100>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#99>HEAD is now at 5da8010 Upload se-rt-services-utils 1.2.0.1210 [4002]
+Git#96>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#101>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#99>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Finished processing se-rt-services-utils
+Git#102>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#95>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#103>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#100>HEAD is now at cfa4630 Upload bt-fw-ifx-cyw55500a1 3.1.0.2808 [3780]
+Git#100>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing bt-fw-ifx-cyw55500a1
+Git#104>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#101>HEAD is now at 760f477 Upload mtb-ipc [4394]
+Git#101>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-ipc
+Git#105>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Git#103>HEAD is now at d4d7f34 Upload async-transfer [4092]
+Git#103>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing async-transfer
+Git#106>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#104>HEAD is now at 5ebea03 Upload mtb-srf [4092]
+Git#104>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-srf
+Git#106>HEAD is now at 7c85992 Upload core-lib [4092]
+Git#106>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing core-lib
+Git#102>HEAD is now at 8a30e35 Upload mtb-dsl-pse8xxgp 1.2.0.895 [4394]
+Git#102>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-dsl-pse8xxgp
+Git#105>HEAD is now at 8f577aaf Upload device-db 4.34.0.9502 [4379]
+Git#105>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Finished processing device-db
+Successfully committed changes to the project 'proj_cm33_s'.
+0 error(s), 0 warning(s)
+Successfully updated project "proj_cm33_s"
+Updating project "proj_cm55" ...
+Starting to commit changes to the filesystem and project 'proj_cm55'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/libs/core-lib.mtb'.
+Removed the file 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/libs/device-db.mtb'.
+Writing mtb file for asset 'core-lib' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/deps'.
+Writing mtb file for asset 'device-db' to the folder 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/deps'.
+Git#107>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#108>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#109>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#110>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#107>From https://mtbgit.infineon.cn/cypresssemiconductorco/abstraction-rtos
+Git#107> * [new branch]      master                -> master
+Git#108>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#111>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/display-amoled-co5300/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Git#107> * [new branch]      release-preproduction -> release-preproduction
+Git#109>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#112>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/display-dsi-waveshare-4-3-lcd/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Git#107>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#113>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/latest-v10.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#110>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#114>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lvgl/v9.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress v9.2.0
+Git#111>HEAD is now at f7b8ae4 Upload display-amoled-co5300 1.0.0.213 [3998]
+M	mtb_display_co5300.c
+M	mtb_display_co5300.h
+Git#111>
+Git#111>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/display-amoled-co5300/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Finished processing display-amoled-co5300
+Git#115>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#112>HEAD is now at 5f3d650 Upload display-dsi-waveshare-4-3-lcd 1.0.0.51 [3998]
+Git#112>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/display-dsi-waveshare-4-3-lcd/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Finished processing display-dsi-waveshare-4-3-lcd
+Git#116>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#113>From https://mtbgit.infineon.cn/cypresssemiconductorco/freertos
+Git#113> * [new branch]      v10.4.303-Beta -> v10.4.303-Beta
+Git#113>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/latest-v10.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#117>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#115>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#118>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#116>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#119>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/serial-memory/release-v3.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.1.0
+Git#117>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#120>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft5406/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Git#119>HEAD is now at ae90b88 Upload serial-memory [4092]
+Git#119>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/serial-memory/release-v3.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.1.0
+Finished processing serial-memory
+Git#121>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft6146-m00/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#118>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#122>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#120>HEAD is now at f35c28d Upload touch-ctp-ft5406 1.0.0.18 [3998]
+Git#120>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft5406/release-v1.0.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.0.0
+Finished processing touch-ctp-ft5406
+Git#123>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#121>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft6146-m00/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#124>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Git#124>HEAD is now at d00730d Upload cmsis 6.1.0.171 [3998]
+Git#124>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/cmsis/release-v6.1.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v6.1.0
+Finished processing cmsis
+Git#125>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Git#122>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#126>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Git#123>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com fetch --recurse-submodules=no --tags --force cypress --update-head-ok "refs/heads/*:refs/heads/*" --progress
+Git#127>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#125>HEAD is now at 70dee10 Upload core-make [4450]
+Git#125>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-make/release-v3.8.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v3.8.0
+Finished processing core-make
+Git#128>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Git#126>HEAD is now at 5da8010 Upload se-rt-services-utils 1.2.0.1210 [4002]
+Git#126>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/se-rt-services-utils/release-v1.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress release-v1.2.0
+Finished processing se-rt-services-utils
+Git#129>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#127>HEAD is now at d4d7f34 Upload async-transfer [4092]
+Git#127>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/async-transfer/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing async-transfer
+Git#130>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#128>HEAD is now at cfa4630 Upload bt-fw-ifx-cyw55500a1 3.1.0.2808 [3780]
+Git#128>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/bt-fw-ifx-cyw55500a1/latest-v3.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v3.X
+Finished processing bt-fw-ifx-cyw55500a1
+Git#131>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/latest-v10.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v10.X
+Git#130>HEAD is now at 5e534ad Upload clib-support [4092]
+Git#130>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/clib-support/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing clib-support
+Git#132>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#132>HEAD is now at 8a30e35 Upload mtb-dsl-pse8xxgp 1.2.0.895 [4394]
+Git#132>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-dsl-pse8xxgp/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-dsl-pse8xxgp
+Git#133>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#133>HEAD is now at 760f477 Upload mtb-ipc [4394]
+Git#133>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-ipc/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-ipc
+Git#134>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#134>HEAD is now at 5ebea03 Upload mtb-srf [4092]
+Git#134>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/mtb-srf/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing mtb-srf
+Git#135>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#135>HEAD is now at b12aaf1 Upload retarget-io [4394]
+Git#135>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/retarget-io/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing retarget-io
+Git#136>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft6146-m00/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#136>HEAD is now at f8970a0 Upload touch-ctp-ft6146-m00 1.0.1.129 [4092]
+Git#136>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/touch-ctp-ft6146-m00/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing touch-ctp-ft6146-m00
+Git#137>Starting: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Git#137>HEAD is now at 7c85992 Upload core-lib [4092]
+Git#137>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/core-lib/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing core-lib
+Git#138>Starting: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Git#131>HEAD is now at 8a19c8d Upload freertos [4326]
+Git#131>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/freertos/latest-v10.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v10.X
+Finished processing freertos
+Git#138>HEAD is now at 8f577aaf Upload device-db 4.34.0.9502 [4379]
+Git#138>Success: git -C C:/Users/hp/.modustoolbox/global/device-db/latest-v4.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v4.X
+Finished processing device-db
+Git#129>HEAD is now at 1b07347 Upload abstraction-rtos [4092]
+Git#129>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/abstraction-rtos/latest-v1.X -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress latest-v1.X
+Finished processing abstraction-rtos
+Git#114>HEAD is now at aa7446344 chore(cmsis-pack): create cmsis-pack for v9.2.0
+Git#114>Success: git -C C:/Users/hp/Desktop/mtw0210/mtb_shared/lvgl/v9.2.0 -c advice.detachedHead=false -c url.https://mtbgit.infineon.cn.insteadOf=https://github.com checkout --progress v9.2.0
+Finished processing lvgl
+Successfully committed changes to the project 'proj_cm55'.
+0 error(s), 0 warning(s)
+Successfully updated project "proj_cm55"
+Total: 0 error(s), 0 warning(s)
+Successfully updated application "C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens"
+Updating Launch Configurations ...
+Calling "make eclipse" ...
+Searching installed tools in progress...
+Searching installed tools complete
+make -C proj_cm33_s eclipse MTB_APPLICATION_SUBPROJECTS="proj_cm33_s proj_cm33_ns proj_cm55 proj_bootloader" MTB_APPLICATION_NAME="PSOC_Edge_Graphics_SmartWatch_Lancens" && make -C proj_cm33_ns eclipse MTB_APPLICATION_SUBPROJECTS="proj_cm33_s proj_cm33_ns proj_cm55 proj_bootloader" MTB_APPLICATION_NAME="PSOC_Edge_Graphics_SmartWatch_Lancens" && make -C proj_cm55 eclipse MTB_APPLICATION_SUBPROJECTS="proj_cm33_s proj_cm33_ns proj_cm55 proj_bootloader" MTB_APPLICATION_NAME="PSOC_Edge_Graphics_SmartWatch_Lancens" && make -C proj_bootloader eclipse MTB_APPLICATION_SUBPROJECTS="proj_cm33_s proj_cm33_ns proj_cm55 proj_bootloader" MTB_APPLICATION_NAME="PSOC_Edge_Graphics_SmartWatch_Lancens" && true
+make[1]: Entering directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s'
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Prebuild operations complete
+Toolchain validation: PASS
+Initializing build: proj_cm33_s Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_cm33_s Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.cproject
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.project
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/.cproject
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s/.project
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase All.launch
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase Device.launch
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Program Application.launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Program (KitProg3_MiniProg4).launch
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Debug MultiCore (KitProg3_MiniProg4).launch
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Debug Multicore (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Attach (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Debug (KitProg3_MiniProg4).launch
+
+Instructions:
+1. Open Eclipse IDE for ModusToolbox
+2. Select 'Import Existing Application In-Place' from the QuickPanel
+3. Browse to the application root directory
+
+For more information, refer to the Eclipse IDE for ModusToolbox user guide.
+
+make[1]: Leaving directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_s'
+make[1]: Entering directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns'
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+FW_FILE_PATH_NAME is: "../../mtb_shared/wifi-host-driver/latest-v5.X/WHD/COMPONENT_WIFI6/resources/firmware/COMPONENT_55500/COMPONENT_SM/55500A1.trxcse"
+UNAME_S is: CYGWIN_NT-10.0-26100
+FW_FILE_SIZE is: 306688
+The wifi resource path is: ../../mtb_shared/wifi-resources/release-v3.0.0
+The MAC address is: 00:A0:50:09:c7:d0
+NVRAM_FILE_PATH_NAME is: "../../mtb_shared/wifi-resources/release-v3.0.0/nvram/COMPONENT_WIFI6/COMPONENT_55500/COMPONENT_CYW55513_MOD_PSE84_SOM/cyw55513modpse84som_rev3.txt"
+CLM_FILE_PATH_NAME is: "../../mtb_shared/wifi-resources/release-v3.0.0/clm/COMPONENT_WIFI6/COMPONENT_55500/COMPONENT_CYW55513_MOD_PSE84_SOM/55500A1.clm_blob"
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Prebuild operations complete
+Toolchain validation: PASS
+Initializing build: proj_cm33_ns Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+FW_FILE_PATH_NAME is: "../../mtb_shared/wifi-host-driver/latest-v5.X/WHD/COMPONENT_WIFI6/resources/firmware/COMPONENT_55500/COMPONENT_SM/55500A1.trxcse"
+UNAME_S is: CYGWIN_NT-10.0-26100
+FW_FILE_SIZE is: 306688
+The wifi resource path is: ../../mtb_shared/wifi-resources/release-v3.0.0
+The MAC address is: 00:A0:50:09:c7:d0
+NVRAM_FILE_PATH_NAME is: "../../mtb_shared/wifi-resources/release-v3.0.0/nvram/COMPONENT_WIFI6/COMPONENT_55500/COMPONENT_CYW55513_MOD_PSE84_SOM/cyw55513modpse84som_rev3.txt"
+CLM_FILE_PATH_NAME is: "../../mtb_shared/wifi-resources/release-v3.0.0/clm/COMPONENT_WIFI6/COMPONENT_55500/COMPONENT_CYW55513_MOD_PSE84_SOM/55500A1.clm_blob"
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_cm33_ns Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/.cproject
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns/.project
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_ns Program (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_ns Attach (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_ns Debug (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Debug MultiCore (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase All.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase Device.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Program Application.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Debug Multicore (KitProg3_MiniProg4).launch
+
+Instructions:
+1. Open Eclipse IDE for ModusToolbox
+2. Select 'Import Existing Application In-Place' from the QuickPanel
+3. Browse to the application root directory
+
+For more information, refer to the Eclipse IDE for ModusToolbox user guide.
+
+make[1]: Leaving directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm33_ns'
+make[1]: Entering directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55'
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Prebuild operations complete
+Toolchain validation: PASS
+Initializing build: proj_cm55 Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_cm55 Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/.cproject
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55/.project
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm55 Program (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm55 Add CM55 to CM33 (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm55 Attach (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm55 Debug (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Debug MultiCore (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase All.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase Device.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Program Application.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Debug Multicore (KitProg3_MiniProg4).launch
+
+Instructions:
+1. Open Eclipse IDE for ModusToolbox
+2. Select 'Import Existing Application In-Place' from the QuickPanel
+3. Browse to the application root directory
+
+For more information, refer to the Eclipse IDE for ModusToolbox user guide.
+
+make[1]: Leaving directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_cm55'
+make[1]: Entering directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader'
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Prebuild operations complete
+Toolchain validation: PASS
+Initializing build: proj_bootloader Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Using Python (detected in Cygwin, filtered): /cygdrive/c/Python313/python
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/hp/ModusToolbox/tools_3.7/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: proj_bootloader Debug APP_KIT_PSE84_EVAL_EPC2 GCC_ARM
+Prebuild operations complete
+# 0: Loading the application in directory 'C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/.cproject
+Generated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader/.project
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_bootloader Program (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_bootloader Attach (KitProg3_MiniProg4).launch
+Generated .mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_bootloader Debug (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Debug MultiCore (KitProg3_MiniProg4).launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase All.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Erase Device.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens Program Application.launch
+Updated C:/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/.mtbLaunchConfigs/PSOC_Edge_Graphics_SmartWatch_Lancens.proj_cm33_s Debug Multicore (KitProg3_MiniProg4).launch
+
+Instructions:
+1. Open Eclipse IDE for ModusToolbox
+2. Select 'Import Existing Application In-Place' from the QuickPanel
+3. Browse to the application root directory
+
+For more information, refer to the Eclipse IDE for ModusToolbox user guide.
+
+make[1]: Leaving directory '/cygdrive/c/Users/hp/Desktop/mtw0210/PSOC_Edge_Graphics_SmartWatch_Lancens/proj_bootloader'
+"make eclipse" succeeded
+
+Starting to refresh dependencies for project 'proj_bootloader'.
+Refreshed all dependencies for project 'proj_bootloader'.
+Starting to refresh dependencies for project 'proj_cm33_ns'.
+Refreshed all dependencies for project 'proj_cm33_ns'.
+Starting to refresh dependencies for project 'proj_cm33_s'.
+Refreshed all dependencies for project 'proj_cm33_s'.
+Starting to refresh dependencies for project 'proj_cm55'.
+Refreshed all dependencies for project 'proj_cm55'.
+
+Summary:
+Successfully updated project "proj_bootloader"
+Successfully updated project "proj_cm33_ns"
+Successfully updated project "proj_cm33_s"
+Successfully updated project "proj_cm55"
+Successfully refreshed dependencies.
+Done.

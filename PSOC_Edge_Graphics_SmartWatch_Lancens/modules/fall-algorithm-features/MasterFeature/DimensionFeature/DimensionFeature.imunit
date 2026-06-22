@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Imaginet>
+    <Function unit="Dimension Feature">
+        <DisplayName>Dimension Feature</DisplayName>
+        <DisplayPath>/Custom/Features</DisplayPath>
+        <Description> This function calculates the dimension of the Fall.
+        </Description>
+        <Parameters>
+            <InputSocket name="input" pipe="data" description="Data to be enqueue to buffer."/>
+            <OutputSocket name="output" shape="input.shape" type="input.type" pipe="data" />
+        </Parameters>
+        <Implementations>
+            <Implementation language="C" fragment="dimension_feature.h:dimension" call="dimension_feature(input, output)">
+                <Conditional value="input.type == System.Float32" />
+                <Conditional value="output.type == System.Float32" />
+            </Implementation>
+        </Implementations>
+    </Function>
+</Imaginet>

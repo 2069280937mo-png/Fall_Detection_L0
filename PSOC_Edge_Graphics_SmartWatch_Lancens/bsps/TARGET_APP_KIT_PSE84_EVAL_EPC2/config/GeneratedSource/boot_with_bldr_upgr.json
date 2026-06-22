@@ -1,0 +1,151 @@
+{
+    "schema-version": 1.0,
+    "content":
+    [
+        {
+            "name": "Image 0",
+            "enabled" : true,
+            "commands" :
+            [
+                {
+                    "command" : "sign",
+                    "inputs" :
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_s.hex",
+                            "header-size": "0x400",
+                            "fill-value" : "0xFF",
+                            "slot-size" : "0x000A0000",
+                            "overwrite-only" : true,
+                            "hex-address" : "0x70880000",
+                            "pad": true
+                        }
+                    ],
+                    "outputs":
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_s_signed.hex",
+                            "format": "ihex"
+                        }
+                    ]
+                    ,
+                    "extra_config" : [
+                        {
+                            "project" : "proj_cm33_s",
+                            "debug_config_name" : "proj_cm33_s",
+                            "default" : false,
+                            "build_dependency" : "project"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Image 1",
+            "enabled" : true,
+            "commands" :
+            [
+                {
+                    "command" : "sign",
+                    "inputs" :
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_ns.hex",
+                            "header-size": "0x400",
+                            "fill-value" : "0xFF",
+                            "slot-size" : "0x000A0000",
+                            "overwrite-only" : true,
+                            "hex-address" : "0x60920000",
+                            "pad": true
+                        }
+                    ],
+                    "outputs":
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_ns_signed.hex",
+                            "format": "ihex"
+                        }
+                    ]
+                    ,
+                    "extra_config" : [
+                        {
+                            "project" : "proj_cm33_ns",
+                            "debug_config_name" : "proj_cm33_ns",
+                            "default" : false,
+                            "build_dependency" : "project"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Image 2",
+            "enabled" : true,
+            "commands" :
+            [
+                {
+                    "command" : "sign",
+                    "inputs" :
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm55.hex",
+                            "header-size": "0x400",
+                            "fill-value" : "0xFF",
+                            "slot-size" : "0x00640000",
+                            "overwrite-only" : true,
+                            "hex-address" : "0x609C0000",
+                            "pad": true
+                        }
+                    ],
+                    "outputs":
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm55_signed.hex",
+                            "format": "ihex"
+                        }
+                    ]
+                    ,
+                    "extra_config" : [
+                        {
+                            "project" : "proj_cm55",
+                            "debug_config_name" : "proj_cm55",
+                            "default" : false,
+                            "build_dependency" : "project"
+                        }
+                    ]
+                }
+            ]
+        }
+,
+        {
+            "name": "merge",
+            "enabled": true,
+            "commands" :
+            [
+                {
+                    "command" : "merge",
+                    "inputs" :
+                    [
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_s_signed.hex"
+                        },
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm33_ns_signed.hex"
+                        },
+                        {
+                            "file" : "../../../../build/project_hex/proj_cm55_signed.hex"
+                        }
+                    ],
+                    "outputs" :
+                    [
+                        {
+                            "file" : "../../../../build/app_combined.hex",
+                            "format" : "ihex",
+                            "overlap" : "ignore"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "asset-name": "async-transfer",
+        "locked-commit": "release-v1.1.0"
+    },
+    {
+        "asset-name": "cmsis",
+        "locked-commit": "release-v6.1.0"
+    },
+    {
+        "asset-name": "core-make",
+        "locked-commit": "release-v3.8.0"
+    },
+    {
+        "asset-name": "cy-mbedtls-acceleration",
+        "locked-commit": "release-v3.0.0"
+    },
+    {
+        "asset-name": "se-rt-services-utils",
+        "locked-commit": "release-v1.2.0"
+    }
+]

@@ -1,0 +1,15 @@
+build/
+Debug/
+Release/
+*_build/
+.metadata/
+.vscode/
+**/.ninja_log
+**/nul
+**/.mtbqueryapi
+bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/design.modus.lock
+bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/GeneratedSource/cycfg_system.backup
+bsps/TARGET_APP_KIT_PSE84_EVAL_EPC2/config/GeneratedSource/cycfg_system.c.backup
+proj_cm33_ns/flashmap.mk
+
+
